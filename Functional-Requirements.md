@@ -1,6 +1,6 @@
 Function 1:
 
-  <p>title: download app</p>
+    title: download app
 
   DESC: a user should be able to download the app
 
