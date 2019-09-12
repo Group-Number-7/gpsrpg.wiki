@@ -12,15 +12,15 @@ Function 2:
 
 Function 3:
 
-   TITLE: register account
+    TITLE: register account
 
-   DESC: a user should be able to register a new account
+    DESC: a user should be able to register a new account
 
 Function 4:
 
-   TITLE: login / logout
+    TITLE: login / logout
 
-   DESC: a user should be able to login / logout of their account
+    DESC: a user should be able to login / logout of their account
 
 Function 5:
 
