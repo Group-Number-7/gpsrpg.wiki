@@ -51,7 +51,6 @@ Function 9:
  TITLE: battles
 
  DESC: a user should be able to find enemies on the map and start encounters with them. Battles should be turn 
-
        based and end in either the player being defeated or the enemy being defeated
 
 Function 10:
