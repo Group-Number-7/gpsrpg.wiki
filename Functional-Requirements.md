@@ -6,9 +6,9 @@ Function 1:
 
 Function 2:
 
-   TITLE: update app
+    TITLE: update app
 
-   DESC: a user should be notified of new releases and be able to update the app
+    DESC: a user should be notified of new releases and be able to update the app
 
 Function 3:
 
