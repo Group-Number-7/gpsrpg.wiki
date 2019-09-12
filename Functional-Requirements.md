@@ -6,13 +6,11 @@ Function 1:
 Function 2:
 
    TITLE: update app
-
    DESC: a user should be notified of new releases and be able to update the app
 
 Function 3:
 
    TITLE: register account
-
    DESC: a user should be able to register a new account
 
 Function 4:
