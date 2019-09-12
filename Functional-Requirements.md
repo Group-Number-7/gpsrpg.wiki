@@ -24,37 +24,37 @@ Function 4:
 
 Function 5:
 
-   TITLE: player creation
+    TITLE: player creation
 
-   DESC: a user should be able to create a character
+    DESC: a user should be able to create a character
 
 Function 6:
 
-   TITLE: player progression
+    TITLE: player progression
 
-   DESC: a use should be able to progress their character through levels
+    DESC: a use should be able to progress their character through levels
 
 Function 7:
 
-   TITLE: Interactive Map View
+    TITLE: Interactive Map View
 
-   DESC: user should be able to see an AR map which servers as the main map screen of the game
+    DESC: user should be able to see an AR map which servers as the main map screen of the game
 
 Function 8:
 
-   TITLE: Interactive objects on the map
+    TITLE: Interactive objects on the map
 
-   DESC: there should be objects on the map (enemies, items, etc.) that the user can interact with
+    DESC: there should be objects on the map (enemies, items, etc.) that the user can interact with
 
 Function 9:
 
-   TITLE: battles
+    TITLE: battles
 
-   DESC: a user should be able to find enemies on the map and start encounters with them. Battles should be turn 
+    DESC: a user should be able to find enemies on the map and start encounters with them. Battles should be turn 
        based and end in either the player being defeated or the enemy being defeated
 
 Function 10:
 
-   TITLE: rewards
+    TITLE: rewards
 
-   DESC: upon defeating an opponent, a player should receive rewards from the encounter
+    DESC: upon defeating an opponent, a player should receive rewards from the encounter
