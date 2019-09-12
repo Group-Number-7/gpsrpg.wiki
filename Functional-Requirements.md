@@ -1,22 +1,22 @@
-Function 1:
+# Function 1:
 
-    TITLE: download app
+TITLE: download app
 
-    DESC: a user should be able to download the app
+DESC: a user should be able to download the app
 
-Function 2:
+# Function 2:
 
-    TITLE: update app
+TITLE: update app
 
-    DESC: a user should be notified of new releases and be able to update the app
+DESC: a user should be notified of new releases and be able to update the app
 
-Function 3:
+# Function 3:
 
     TITLE: register account
 
     DESC: a user should be able to register a new account
 
-Function 4:
+# Function 4:
 
     TITLE: login / logout
 
