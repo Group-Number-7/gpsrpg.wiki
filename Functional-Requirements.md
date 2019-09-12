@@ -1,8 +1,7 @@
 Function 1:
 
-    title: download app
-
-  DESC: a user should be able to download the app
+    TITLE: download app
+    DESC: a user should be able to download the app
 
 Function 2:
 
