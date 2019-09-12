@@ -1,21 +1,27 @@
 Function 1:
  title: download app
  DESC: a user should be able to download the app
+
 Function 2:
  TITLE: update app
  DESC: a user should be notified of new releases and be able to update the app
+
 Function 3:
  TITLE: register account
  DESC: a user should be able to register a new account
+
 Function 4:
  TITLE: login / logout
  DESC: a user should be able to login / logout of their account
+
 Function 5:
  TITLE: player creation
  DESC: a user should be able to create a character
+
 Function 6:
  TITLE: player progression
  DESC: a use should be able to progress their character through levels
+
 Function 7:
  TITLE: Interactive Map View
  DESC: user should be able to see an AR map which servers as the main map screen of the game
