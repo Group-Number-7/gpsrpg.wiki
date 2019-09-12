@@ -1,10 +1,10 @@
-# Function 1:
+## Function 1:
 
 TITLE: download app
 
 DESC: a user should be able to download the app
 
-# Function 2:
+## Function 2:
 
 TITLE: update app
 
