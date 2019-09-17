@@ -39,7 +39,9 @@ DESC: a user should be able to find enemies on the map and start encounters with
 
 DESC: upon defeating an opponent, a player should receive rewards from the encounter
 
-### Function 11:_an inventory of items gathered by the player (data on server backend and frontend method for displaying player's inventory)
+### Function 11:
+
+DESC: an inventory of items gathered by the player (data stored on server backend and frontend method for displaying player's inventory)
 
 ### Function 12: Server
 
