@@ -46,3 +46,7 @@ DESC: an inventory of items gathered by the player (data stored on server backen
 ### Function 12: Server
 
 DESC: a server for storing information on players, login authentication, game world hosting
+
+### Future Function:
+
+DESC: multiplayer where you can see a friend near your character. 
