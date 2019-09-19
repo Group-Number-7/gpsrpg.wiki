@@ -20,7 +20,7 @@ DESC: a user should be able to create a character
 
 ### Function 6: Player Progression
 
-DESC: a use should be able to progress their character through levels
+DESC: a user should be able to progress their character through levels
 
 ### Function 7: Interactive Map View
 
