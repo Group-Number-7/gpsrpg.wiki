@@ -1,1 +1,3 @@
-Welcome to the gpsrpg wiki!
+#The Project:
+
+Our project is a classic RPG played on Android devices in a semi-AR environment, similar to Pokemon Go and Ingres. The player moves through the game world by moving in real life, using the phone's GPS data to explore the world and encounter enemies. Upon encountering enemies, the player will fight them in turn based combat. Upon defeating the enemies, the player will receive rewards which help progress their character's stats and capabilities to help in future fights.
