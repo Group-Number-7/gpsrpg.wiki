@@ -4,3 +4,5 @@
 4. Google Maps API to render the playing screen
 5. Firebase to handle authentication and analytics
 6. MongoDB to store user info, items, enemies and any other game logic
+
+Edited due to comment on line 2
