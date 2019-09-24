@@ -1,1 +1,1 @@
-wireframe.png
+![](https://github.com/Group-Number-7/gpsrpg/blob/master/wireframe.png?raw=true)
