@@ -28,7 +28,8 @@ More Info: User progression will happen in a number of ways:
    2. players will earn new items as they defeat enemies to improve their character
    3. players will be able to customize their character as they progress to tailor to their play style (e.g. class, skills)
       1. these customizations will be for purchase with money earned in-game
-The above description was added due to comment on line 3 of the comment sheet
+
+_The above description was added due to comment on line 3 of the comment sheet_
 
 ### Function 7: Interactive Map View
 
@@ -42,6 +43,10 @@ DESC: there should be objects on the map (enemies, items, etc.) that the user ca
 
 DESC: a user should be able to find enemies on the map and start encounters with them. Battles should be turn 
        based and end in either the player being defeated or the enemy being defeated
+    
+If a character is defeated, they will lose a portion of their gold (amount undecided), and they must buy potions to restore their health
+
+_Description was added due to comment on line 5 of the comment sheet_
 
 ### Function 10: Rewards
 
