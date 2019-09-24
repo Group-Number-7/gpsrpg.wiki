@@ -21,6 +21,14 @@ DESC: a user should be able to create a character
 ### Function 6: Player Progression
 
 DESC: a user should be able to progress their character through levels
+More Info: User progression will happen in a number of ways:
+1. player levels: players will level up as they earn experience from defeating enemies
+2. player resources:
+   1. players will earn money as they defeat enemies
+   2. players will earn new items as they defeat enemies to improve their character
+   3. players will be able to customize their character as they progress to tailor to their play style (e.g. class, skills)
+      1. these customizations will be for purchase with money earned in-game
+The above description was added due to comment on line 3 of the comment sheet
 
 ### Function 7: Interactive Map View
 
