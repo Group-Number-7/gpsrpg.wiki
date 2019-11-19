@@ -70,7 +70,7 @@ A server for storing information on players, login authentication, game world ho
 
 ### Function 13: Abilities
 
-The player's character will gain abilities by leveling up, which can be chosen and taken into battles to be used against enemies. Abilities will serve special functions such as dealing different types of damage, protecting the player, or healing damage.
+The player's character will gain abilities by leveling up, which can be chosen and taken into battles to be used against enemies. Abilities will serve special functions such as dealing different types of damage, protecting the player, or restoring health.
 
 Dependencies: Progression (FR6), Battles (FR9)
 
