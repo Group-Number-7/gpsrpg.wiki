@@ -13,6 +13,7 @@ A user should be able to register a new account.
 ### Function 4: Login / Logout
 
 A user should be able to login / logout of their account.
+Dependencies: Everything that requires authentication.
 
 ### Function 5: Player Creation
 
@@ -30,10 +31,12 @@ More Info: User progression will happen in a number of ways:
       1. these customizations will be for purchase with money earned in-game
 
 _The above description was added due to comment on line 3 of the comment sheet_
+Dependencies: Battles (FR9)
 
 ### Function 7: Interactive Map View
 
 User should be able to see an AR map which serves as the main map screen of the game.
+Dependencies: Battles (FR9)
 
 ### Function 8: Interactive Map Objects
 
@@ -44,13 +47,14 @@ There should be objects on the map (enemies, items, etc.) that the user can inte
 A user should be able to find enemies on the map and start encounters with them. Battles should be turn 
        based and end in either the player being defeated or the enemy being defeated.
     
-If a character is defeated, they will lose a portion of their gold (amount undecided), and they must buy potions to restore their health
+If a character is defeated, they will lose a portion of their gold (amount undecided), and they must use potion items to restore their health
 
 _Description was added due to comment on line 5 of the comment sheet_
 
 ### Function 10: Rewards
 
 Upon defeating an opponent, a player should receive rewards from the encounter.
+Dependencies: Progression (FR6), Inventory and Items (FR11)
 
 ### Function 11: Inventory and Items
 
